@@ -12,6 +12,9 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')
 from app.config import settings
 from app.database import Base
 from app.models.user import UserModel
+from app.models.event import EventModel
+from app.models.pengunjung import PengunjungModel
+from app.models.event_pengunjung import EventPengunjungModel
 
 
 # this is the Alembic Config object, which provides
